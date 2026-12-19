@@ -7,37 +7,53 @@
   "category": "Board & strategy",
   "platform": "Android (planned release)",
   "tagline": "Classic board games. One collection.",
-  "summary": "Four familiar board games in one offline collection: Ludo, Chess, Carrom and Snakes & Ladders.",
-  "description": "Enjoy Ludo, Chess, Carrom and Snakes & Ladders in a single Android game. Gameplay is designed for offline use; advertisements require connectivity.",
-  "icon": "icon.svg",
+  "summary": "Classic board games and puzzles in one offline collection: Ludo, Chess, Carrom, Snakes & Ladders, Checkers and Sudoku.",
+  "description": "Enjoy Ludo, Chess, Carrom, Snakes & Ladders, Checkers and Sudoku in one Android game. Play solo, challenge computer opponents or share the device with friends and family in supported games. Gameplay is designed for offline use; advertisements require connectivity.",
+  "icon": "icon.webp",
   "stores": {
     "googlePlay": null,
     "appStore": null
   },
   "screenshots": [
     {
-      "caption": "Main menu",
-      "image": null
-    },
-    {
-      "caption": "Ludo gameplay",
-      "image": null
+      "caption": "Game collection",
+      "image": "screenshots/main-menu.webp",
+      "alt": "BoardGalaxy main menu with Ludo, Chess, Snakes & Ladders, Carrom, Checkers and Sudoku"
     },
     {
       "caption": "Chess gameplay",
-      "image": null
+      "image": "screenshots/chess.webp",
+      "alt": "Chess match with a human player and computer opponent"
     },
     {
-      "caption": "Carrom gameplay",
-      "image": null
+      "caption": "Ludo setup",
+      "image": "screenshots/ludo-setup.webp",
+      "alt": "Ludo setup showing two to six players, pawn counts and a hexagonal board"
     },
     {
       "caption": "Snakes & Ladders",
-      "image": null
+      "image": "screenshots/snakes-and-ladders.webp",
+      "alt": "Dark theme Snakes & Ladders game board with mouse pieces"
     },
     {
-      "caption": "Player selection",
-      "image": null
+      "caption": "Carrom gameplay",
+      "image": "screenshots/carrom.webp",
+      "alt": "Carrom board with four players and striker aiming control"
+    },
+    {
+      "caption": "Checkers gameplay",
+      "image": "screenshots/checkers.webp",
+      "alt": "Checkers board with red and ivory pieces, human versus robot"
+    },
+    {
+      "caption": "Sudoku puzzle",
+      "image": "screenshots/sudoku.webp",
+      "alt": "Nine-by-nine Sudoku puzzle with notes and erase controls"
+    },
+    {
+      "caption": "Human vs robot",
+      "image": "screenshots/chess-setup.webp",
+      "alt": "Chess setup with human and robot options and adjustable robot difficulty"
     }
   ],
   "modes": [
@@ -83,6 +99,19 @@
         "Medium",
         "Hard"
       ]
+    },
+    {
+      "name": "Checkers",
+      "initials": "CK",
+      "players": "2 players",
+      "description": "Move diagonally, capture opposing pieces and promote your checkers to kings. Play against a friend or a computer opponent."
+    },
+    {
+      "name": "Sudoku",
+      "initials": "SU",
+      "players": "1 player",
+      "playMode": "Solo puzzle",
+      "description": "Fill the grid so every row, column and block contains each required symbol once. Use notes and erase controls to solve puzzles at your own pace. Includes 9 × 9 and 16 × 16 grids."
     }
   ],
   "facts": [
@@ -106,7 +135,11 @@
     ],
     [
       "Can I play against bots?",
-      "Yes. Each supported player seat can be human or computer-controlled."
+      "Yes. In supported multiplayer games, you can choose human or computer-controlled players. Sudoku is a solo puzzle."
+    ],
+    [
+      "Can I play with friends on the same device?",
+      "Yes. Select human players for the supported local multiplayer games. Player counts vary by game."
     ],
     [
       "When will the game be available?",
@@ -118,5 +151,6 @@
       "First release",
       "In preparation. No public version has been released yet."
     ]
-  ]
+  ],
+  "featureGraphic": "feature-graphic.webp"
 }
