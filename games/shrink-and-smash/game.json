@@ -1,0 +1,62 @@
+{
+  "slug": "shrink-and-smash",
+  "name": "Shrink & Smash",
+  "shortName": "Shrink & Smash",
+  "initials": "S&S",
+  "status": "In development",
+  "upcoming": true,
+  "category": "Arcade · Ball adventure",
+  "platform": "Android (planned)",
+  "tagline": "Go small. Smash big. Keep bouncing.",
+  "summary": "A tower ball adventure in development: shrink through tight gaps, grow to smash glass and collect lightning charges.",
+  "description": "Guide a bouncing ball around stacked discs. Dodge spikes and moving obstacles, shrink through narrow openings, then grow to break glass. Collect coins and lightning charges as you work your way down the tower. The game is being built for quick attempts and increasingly challenging levels; artwork shown here is promotional concept art.",
+  "icon": "icon.webp",
+  "featureGraphic": "feature-graphic.webp",
+  "stores": { "googlePlay": null, "appStore": null },
+  "modesTitle": "How you play",
+  "modesEyebrow": "Small moves. Big smashes.",
+  "modes": [
+    {
+      "name": "Steer the bounce",
+      "initials": "↔",
+      "players": "Single player",
+      "playMode": "Swipe left / right",
+      "description": "The ball bounces automatically. Move it around the disc to choose your route, collect coins and avoid spikes. You stay in control of where it lands."
+    },
+    {
+      "name": "Shrink to slip through",
+      "initials": "↓",
+      "players": "Size control",
+      "playMode": "Hold downward",
+      "description": "Swipe downward and hold to make the ball smaller. Steer while shrunk to pass through tight side openings and time your way past changing gates. Release to return to normal size."
+    },
+    {
+      "name": "Grow to smash glass",
+      "initials": "↑",
+      "players": "Size control",
+      "playMode": "Hold upward",
+      "description": "Swipe upward and hold to enlarge the ball and break glass floor panels or side barriers. Keep steering while enlarged, and watch for obstacles that need a smaller ball."
+    },
+    {
+      "name": "Collect and charge",
+      "initials": "ϟ",
+      "players": "Coins & power-ups",
+      "playMode": "Lightning burst",
+      "description": "Spinning coins dissolve into golden vapour when collected. Pick up a lightning charge to surround the ball with energy and launch a short, high-speed smashing burst."
+    }
+  ],
+  "facts": [
+    ["100 levels planned", "Unlock levels in order, with new obstacles and increasing difficulty. The final level count and features will be confirmed at release."],
+    ["Your progress", "Level unlocks, coins, best scores and sound settings are saved locally on your device."],
+    ["Play offline", "Core gameplay is designed for offline use. Ads, external links and advertising privacy choices require internet access."],
+    ["First gameplay ad-free", "After the first gameplay attempt, a mandatory age-selection screen appears before further play. Only players aged 18 or older are eligible for ads, subject to applicable privacy choices."]
+  ],
+  "faq": [
+    ["When can I download Shrink & Smash?", "The game is in development. Store links and actual gameplay screenshots will be added when available. Features described here reflect the planned game."],
+    ["Which ads does the game use?", "The planned Android release uses Google AdMob banner, interstitial and rewarded ads for eligible players aged 18 or older. Banners appear only on the home / level-selection screen. Interstitials appear at natural breaks between attempts, never during active play, and are subject to a minimum five-minute interval. Rewarded ads are an optional way to continue after a failed attempt."],
+    ["How does the age screen work?", "Your first gameplay attempt has no ads, including rewarded ads. After that attempt, you must select your birth year on a neutral age screen before starting another attempt. No birth year is selected by default. Players under 18 and players whose age is unknown receive no ads or rewarded-ad offers."],
+    ["Is entering my age the same as advertising consent?", "No. Age selection establishes eligibility only. Eligible adults receive advertising privacy choices where applicable, and those choices control whether and how ads can be requested. Declining consent does not lock the core game."],
+    ["Do I have to watch a rewarded ad to keep playing?", "No. Rewarded continuation is optional and is offered only when eligible and available. You can restart an attempt without watching a rewarded ad. Offline, under-18 and unknown-age players can still play the core game."],
+    ["How do I manage my data or get help?", "Read the game-specific privacy policy below for local saves, age eligibility, advertising data and deletion choices. For support, email malaviprathamesh6@gmail.com."]
+  ]
+}
